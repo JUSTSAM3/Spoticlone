@@ -1,5 +1,5 @@
 package unbosque.edu.co.Spoticlone.config;
-
+// Escrito por Samuel
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoClients;
 import org.springframework.beans.factory.annotation.Value;
